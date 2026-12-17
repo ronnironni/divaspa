@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diva Spa — Hebrew &amp; Jewish Learning for Kids 6–11</title>
+<meta name="description" content="Warm, one-on-one Hebrew, Judaism and Jewish holiday lessons for children ages 6 to 11 — on Zoom or in your home. Email to request a lesson date.">
+<link rel="icon" href="divaspa-favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="images/teacher-reading.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Quicksand:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1d3a6e; --navy-deep:#13284f; --blue:#3f6fb5; --sky:#dbe8f7; --sky-deep:#a9c6ea;
+  --cream:#fdf9f3; --sand:#f7f0e4; --mint:#cfe3d8; --lav:#ded3ee; --butter:#f8ecd2;
+  --honey:#e2a93b; --gold:#a8813a; --gold-lt:#e3d1a8; --pom:#c2504a;
+  --ink:#1c2233; --ink-soft:#4a5063; --line:rgba(28,34,51,.13);
+  --serif:'Playfair Display',Georgia,'Times New Roman',serif;
+  --sans:'Quicksand','Helvetica Neue',Arial,sans-serif;
+  --heb:'Frank Ruhl Libre','Times New Roman',serif;
+  --shadow:0 18px 50px -22px rgba(29,58,110,.45);
+  --radius:22px;
+  --wrap:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-gutter:stable}
+body{
+  margin:0;background:var(--cream);color:var(--ink);
+  font-family:var(--sans);font-size:18px;line-height:1.7;font-weight:500;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;letter-spacing:0;margin:0;line-height:1.16;color:var(--navy-deep)}
+h1{font-size:clamp(2.5rem,5.6vw,4.2rem)}
+h2{font-size:clamp(2rem,4.4vw,3.1rem)}
+h3{font-size:clamp(1.4rem,2.4vw,1.85rem)}
+p{margin:0 0 1.05em;font-size:1.06rem}
+.wrap{width:min(var(--wrap),92vw);margin-inline:auto}
+.narrow{width:min(880px,92vw);margin-inline:auto}
+.eyebrow{font-family:var(--sans);font-size:.85rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.heb{font-family:var(--heb);direction:rtl;unicode-bidi:isolate}
+.center{text-align:center}
+.muted{color:var(--ink-soft)}
+section{position:relative}
+.sec{padding:clamp(64px,9vw,120px) 0}
+.sec-head{max-width:720px;margin:0 auto clamp(34px,5vw,60px);text-align:center}
+.sec-head p{color:var(--ink-soft);margin-top:.7em;font-size:1.12rem}
+.rule{width:74px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:18px auto}
+.white{background:#fff;border-block:1px solid var(--line)}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6em;
+  font-family:var(--sans);font-size:1.02rem;font-weight:700;letter-spacing:.04em;
+  padding:.95em 2.3em;border-radius:100px;border:1px solid transparent;cursor:pointer;
+  background:linear-gradient(135deg,var(--blue),var(--navy));color:#fff;
+  box-shadow:0 12px 26px -12px rgba(29,58,110,.9);
+  transition:transform .35s cubic-bezier(.2,.8,.3,1),box-shadow .35s,background .35s,color .35s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 18px 34px -14px rgba(29,58,110,1)}
+.btn-ghost{background:transparent;color:var(--navy-deep);border-color:rgba(29,58,110,.32);box-shadow:none}
+.btn-ghost:hover{background:var(--navy-deep);color:#fff;border-color:var(--navy-deep)}
+.btn-gold{background:linear-gradient(135deg,#f0c463,var(--honey));color:var(--navy-deep);box-shadow:0 12px 26px -12px rgba(168,129,58,.9)}
+.btn-sm{padding:.72em 1.6em;font-size:.95rem}
+
+/* ---------- logo ---------- */
+.brand{display:flex;align-items:center;gap:13px}
+.mark{
+  width:50px;height:56px;flex:none;display:grid;place-items:center;position:relative;
+  border-radius:26px 26px 12px 12px;
+  background:linear-gradient(160deg,var(--blue),var(--navy-deep));
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.16),0 8px 18px -10px rgba(19,40,79,.9);
+  font-family:var(--heb);font-weight:700;font-size:2rem;line-height:1;color:#f3cf7a;padding-top:4px;
+}
+.mark::after{content:"✦";position:absolute;top:-7px;right:-7px;font-size:.85rem;color:var(--honey);font-family:var(--sans)}
+.wm{display:flex;flex-direction:column;line-height:1}
+.wm b{font-family:var(--serif);font-weight:700;font-size:1.7rem;color:var(--navy-deep);letter-spacing:.005em}
+.wm b i{font-style:italic;font-weight:500;color:var(--blue)}
+.wm small{font-family:var(--sans);font-size:.66rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+
+/* ---------- header ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--navy-deep),var(--navy) 50%,var(--blue));
+  font-family:var(--sans);font-size:.86rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:#e9f0fb;text-align:center;padding:11px 12px;
+}
+.topbar a{color:#f3cf7a}
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(253,249,243,.84);
+  backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line);
+  transition:box-shadow .3s,background .3s;
+}
+header.site.scrolled{box-shadow:0 10px 30px -22px rgba(19,40,79,.6);background:rgba(253,249,243,.96)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:12px 0}
+.menu{display:flex;align-items:center;gap:clamp(14px,2.2vw,32px);list-style:none;margin:0;padding:0}
+.menu a{
+  font-family:var(--sans);font-size:1.02rem;font-weight:700;letter-spacing:.02em;position:relative;padding:6px 2px;color:#2b3350;
+  transition:color .3s;white-space:nowrap;
+}
+.menu a::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--honey);border-radius:2px;
+  transform:scaleX(0);transform-origin:right;transition:transform .38s cubic-bezier(.2,.8,.3,1);
+}
+.menu a:hover::after,.menu a.active::after{transform:scaleX(1);transform-origin:left}
+.menu a.active{color:var(--blue)}
+.nav-cta{display:flex;align-items:center;gap:14px}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:#fff;cursor:pointer;align-items:center;justify-content:center}
+.burger span{display:block;width:18px;height:2px;background:var(--navy-deep);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--navy-deep);transition:.3s}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+body.nav-open .burger span{background:transparent}
+body.nav-open .burger span::before{transform:rotate(45deg);top:0}
+body.nav-open .burger span::after{transform:rotate(-45deg);top:0}
+@media(max-width:1060px){
+  .burger{display:flex;position:relative;z-index:90}
+  header.site{backdrop-filter:none;background:rgba(253,249,243,.97)}
+  .menu{
+    position:fixed;top:0;right:0;bottom:0;left:auto;height:100dvh;width:min(340px,86vw);
+    background:var(--cream);align-items:flex-start;overflow-y:auto;overscroll-behavior:contain;
+    flex-direction:column;justify-content:center;gap:22px;padding:90px 34px 40px;
+    transform:translateX(102%);transition:transform .45s cubic-bezier(.2,.8,.3,1);
+    box-shadow:-20px 0 60px -30px rgba(0,0,0,.45);z-index:80;
+  }
+  .menu a{font-size:1.4rem;font-family:var(--serif);font-weight:600}
+  body.nav-open .menu{transform:none}
+  body.nav-open{overflow:hidden}
+  html:has(body.nav-open){overflow:hidden}
+  .nav-cta .btn{display:none}
+}
+@media(max-width:600px){
+  .topbar{font-size:.7rem;letter-spacing:.08em;padding:9px 10px}
+  .split.rev .txt{order:0}
+  .info-row{flex-direction:column;gap:4px}
+  .info-row .k{min-width:0}
+  .sec{padding:56px 0}
+  .card{padding:32px 20px 28px}
+  .pkg{padding:34px 22px 30px}
+  .info-card,.ask{padding:26px 20px}
+  .faq summary{font-size:1.15rem;padding-right:38px}
+  .btn{padding:.9em 1.8em;font-size:.98rem}
+  .wm b{font-size:1.45rem}.wm small{font-size:.58rem;letter-spacing:.14em}
+  .mark{width:44px;height:50px;font-size:1.75rem}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  overflow:hidden;isolation:isolate;padding:clamp(40px,6vw,84px) 0 clamp(54px,7vw,96px);
+  background:
+    radial-gradient(70% 80% at 88% 10%,rgba(169,198,234,.55),transparent 62%),
+    radial-gradient(60% 70% at 0% 100%,rgba(248,236,210,.9),transparent 60%),
+    linear-gradient(160deg,#fefbf6 0%,#f3f7fc 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(28px,5vw,70px);align-items:center}
+@media(max-width:940px){.hero-grid{grid-template-columns:1fr}.hero-txt{text-align:center}.hero .btns{justify-content:center}.hero-art{max-width:520px;margin-inline:auto;width:100%}}
+.shalom{display:inline-flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:100px;padding:6px 18px 6px 8px;margin-bottom:22px;box-shadow:0 10px 24px -18px rgba(29,58,110,.8);font-weight:700;font-size:.95rem;color:var(--ink-soft)}
+.shalom .heb{background:var(--navy);color:#f3cf7a;border-radius:100px;padding:2px 14px 4px;font-size:1.25rem;font-weight:700}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--blue)}
+.hero .lead{font-size:clamp(1.1rem,1.6vw,1.25rem);color:var(--ink-soft);margin-top:20px;max-width:34em}
+@media(max-width:940px){.hero .lead{margin-inline:auto}}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.hero-art{position:relative}
+.arch{border-radius:300px 300px var(--radius) var(--radius);overflow:hidden;aspect-ratio:4/4.6;box-shadow:var(--shadow);border:8px solid #fff;background:var(--sky)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:68% 50%}
+.hero-art::before{content:"";position:absolute;inset:-18px -18px auto auto;width:62%;height:70%;border:1.5px solid var(--gold-lt);border-radius:300px 300px 0 0;z-index:-1}
+.chip{
+  position:absolute;background:#fff;border-radius:18px;padding:12px 18px;box-shadow:0 18px 40px -20px rgba(19,40,79,.75);
+  font-weight:700;font-size:.95rem;line-height:1.25;color:var(--navy-deep);display:flex;align-items:center;gap:12px;animation:bob 6s ease-in-out infinite;
+}
+.chip small{display:block;font-weight:600;color:var(--ink-soft);font-size:.8rem}
+.chip .heb{font-size:1.7rem;font-weight:700;color:var(--blue);letter-spacing:.08em}
+.chip.a{left:-6%;top:16%}
+.chip.b{right:-4%;bottom:12%;animation-delay:-3s}
+.chip .dot{width:38px;height:38px;border-radius:50%;background:var(--butter);display:grid;place-items:center;flex:none}
+.chip .dot svg{width:20px;height:20px;stroke:var(--gold);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:600px){.chip.a{left:-2%}.chip.b{right:-2%}.chip{padding:9px 13px;font-size:.85rem}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.float{position:absolute;font-family:var(--heb);font-weight:700;color:var(--blue);opacity:.09;z-index:-1;user-select:none;pointer-events:none;line-height:1}
+
+/* ---------- trust strip ---------- */
+.trust{background:#fff;border-block:1px solid var(--line)}
+.trust ul{display:flex;justify-content:space-between;align-items:center;list-style:none;margin:0;padding:26px 0;gap:clamp(14px,4vw,54px);text-align:center;flex-wrap:nowrap}
+.trust li{font-family:var(--sans);font-size:clamp(.68rem,1.05vw,.86rem);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#4a5677;white-space:nowrap}
+.trust li::before{content:"✦";color:var(--honey);margin-right:.8em}
+@media(max-width:760px){.trust ul{flex-wrap:wrap;justify-content:center;gap:12px 26px}.trust li{white-space:normal}}
+
+/* ---------- subject cards ---------- */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,26px)}
+@media(max-width:920px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}}
+.card{
+  border-radius:var(--radius);padding:38px 26px 32px;text-align:center;position:relative;overflow:hidden;display:block;
+  border:1px solid rgba(255,255,255,.85);
+  transition:transform .45s cubic-bezier(.2,.8,.3,1),box-shadow .45s;box-shadow:0 14px 34px -26px rgba(29,58,110,.7);
+}
+.card:hover{transform:translateY(-8px);box-shadow:0 26px 46px -26px rgba(29,58,110,.75)}
+.card .ic{
+  width:72px;height:72px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,255,255,.78);box-shadow:0 6px 18px -10px rgba(29,58,110,.55);
+  font-family:var(--heb);font-weight:700;font-size:2.1rem;line-height:1;padding-top:3px;
+}
+.card h3{font-size:1.5rem;font-weight:700}
+.card p{font-size:1.04rem;font-weight:600;color:#39415a;margin:.55em 0 0}
+.card .line{width:42px;height:2px;border-radius:2px;background:rgba(28,34,51,.28);margin:20px auto 0}
+.c1{background:radial-gradient(120% 90% at 50% -10%,rgba(255,255,255,.9),rgba(255,255,255,0) 62%),linear-gradient(165deg,#e9f1fb 0%,#cfe0f5 100%)}
+.c2{background:radial-gradient(120% 90% at 50% -10%,rgba(255,255,255,.9),rgba(255,255,255,0) 62%),linear-gradient(165deg,#fdf4e3 0%,#f9e7c4 100%)}
+.c3{background:radial-gradient(120% 90% at 50% -10%,rgba(255,255,255,.9),rgba(255,255,255,0) 62%),linear-gradient(165deg,#e8f4ee 0%,#d1e7dc 100%)}
+.c4{background:radial-gradient(120% 90% at 50% -10%,rgba(255,255,255,.9),rgba(255,255,255,0) 62%),linear-gradient(165deg,#efe9fa 0%,#ded2f2 100%)}
+.c1 .ic{color:var(--blue)} .c2 .ic{color:#b07d1c} .c3 .ic{color:#3f8f76} .c4 .ic{color:#7b5fbe}
+
+.ribbon{font-family:var(--serif);font-weight:600;color:var(--navy-deep);
+  margin:clamp(40px,6vw,66px) auto 0;border-radius:14px;padding:22px 20px;text-align:center;
+  background:linear-gradient(115deg,#f3f7fc,#fff 25%,#f7f0e4 50%,#fff 72%,#eef4fb);
+  border:1px solid rgba(29,58,110,.09);
+  font-size:clamp(1.2rem,2.6vw,1.9rem);
+}
+.ribbon span{color:var(--honey);margin:0 .5em}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,42px)}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+.step{text-align:center;padding:0 10px}
+.step .num{
+  width:78px;height:78px;border-radius:50%;margin:0 auto 20px;display:grid;place-items:center;
+  border:1px solid var(--gold-lt);color:var(--navy);font-family:var(--heb);font-weight:700;font-size:2.1rem;background:var(--butter);padding-top:3px;
+}
+.step h3{font-size:1.4rem}
+.step p{font-size:1.06rem;color:var(--ink-soft);margin-top:.4em}
+
+/* ---------- split ---------- */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:900px){.split{grid-template-columns:1fr}}
+.split.rev .txt{order:2}
+.frame{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3;background:var(--sky)}
+.frame img{width:100%;height:100%;object-fit:cover}
+.frame.tall{aspect-ratio:4/4.4}
+.sig{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--blue);margin-top:4px}
+.ticks{list-style:none;margin:0 0 1.4em;padding:0}
+.ticks li{padding:7px 0 7px 34px;position:relative;font-weight:600;color:#333b55}
+.ticks li::before{content:"✦";position:absolute;left:4px;top:7px;color:var(--honey)}
+
+/* ---------- ways (lesson formats) ---------- */
+.ways{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(18px,3vw,34px)}
+@media(max-width:860px){.ways{grid-template-columns:1fr}}
+.way{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 16px 40px -30px rgba(29,58,110,.9);border:1px solid var(--line);transition:.45s;display:flex;flex-direction:column}
+.way:hover{transform:translateY(-6px);box-shadow:0 26px 50px -30px rgba(29,58,110,.95)}
+.way .ph{aspect-ratio:16/9;overflow:hidden;background:var(--sky);position:relative}
+.way .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.3,1)}
+.way:hover .ph img{transform:scale(1.05)}
+.way .tagp{position:absolute;left:16px;top:16px;background:var(--navy);color:#fff;font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:7px 16px;border-radius:100px}
+.way .bd{padding:28px 28px 30px;display:flex;flex-direction:column;flex:1}
+.way p{color:var(--ink-soft);margin:.5em 0 1em}
+.way .btn{margin-top:auto;align-self:flex-start}
+
+/* ---------- holidays ---------- */
+.hol{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,26px)}
+@media(max-width:900px){.hol{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.hol{grid-template-columns:1fr}}
+.hcard{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/4.6;box-shadow:0 16px 40px -28px rgba(19,40,79,.9);isolation:isolate;display:block;color:#fff}
+.hcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s cubic-bezier(.2,.8,.3,1)}
+.hcard:hover img{transform:scale(1.06)}
+.hcard::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(19,40,79,0) 30%,rgba(19,40,79,.55) 62%,rgba(15,30,62,.93))}
+.hcard .in{position:absolute;inset:auto 0 0 0;padding:24px 24px 22px}
+.hcard .heb{font-size:1.5rem;font-weight:700;color:#f3cf7a;display:block;text-align:left;direction:rtl;line-height:1.2}
+.hcard h3{color:#fff;font-size:1.6rem;margin-top:2px}
+.hcard p{font-size:.98rem;margin:.4em 0 0;color:#e6ecf7;font-weight:500;line-height:1.5}
+.hcard .when{position:absolute;top:16px;left:16px;background:rgba(255,255,255,.92);color:var(--navy-deep);font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:6px 14px;border-radius:100px}
+.hmini{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:clamp(14px,2vw,26px)}
+@media(max-width:900px){.hmini{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.hmini{grid-template-columns:1fr}}
+.hm{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 22px 20px;transition:.35s}
+.hm:hover{border-color:var(--sky-deep);transform:translateY(-3px)}
+.hm .heb{font-size:1.35rem;font-weight:700;color:var(--blue);display:block;text-align:left}
+.hm b{font-family:var(--serif);font-size:1.2rem;color:var(--navy-deep)}
+.hm p{font-size:.96rem;color:var(--ink-soft);margin:.3em 0 0;line-height:1.5}
+
+/* ---------- alef-bet ---------- */
+.ab{display:grid;grid-template-columns:1fr 300px;gap:clamp(20px,3vw,40px);align-items:stretch}
+@media(max-width:860px){.ab{grid-template-columns:1fr}}
+.ab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:10px;direction:rtl}
+.ab-grid button{
+  aspect-ratio:1;border-radius:16px;border:1px solid var(--line);background:#fff;cursor:pointer;
+  font-family:var(--heb);font-weight:700;font-size:1.9rem;color:var(--navy);line-height:1;padding-top:4px;transition:.25s;
+}
+.ab-grid button:hover{transform:translateY(-3px);border-color:var(--sky-deep);box-shadow:0 12px 22px -16px rgba(29,58,110,.9)}
+.ab-grid button.on{background:linear-gradient(160deg,var(--blue),var(--navy-deep));color:#f3cf7a;border-color:transparent}
+.ab-show{background:linear-gradient(165deg,#e9f1fb,#cfe0f5);border-radius:var(--radius);padding:28px;text-align:center;display:flex;flex-direction:column;justify-content:center;min-height:260px}
+.ab-show .big{font-family:var(--heb);font-weight:700;font-size:7rem;line-height:1;color:var(--navy-deep)}
+.ab-show .nm{font-family:var(--serif);font-weight:700;font-size:1.7rem;color:var(--navy-deep);margin-top:8px}
+.ab-show .sd{font-weight:700;color:var(--ink-soft);font-size:1rem}
+
+/* ---------- topic blocks ---------- */
+.slist{display:grid;grid-template-columns:1fr;gap:clamp(18px,3vw,30px)}
+.srv{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 16px 40px -30px rgba(29,58,110,.9);display:grid;grid-template-columns:.8fr 1.2fr;transition:.45s;border:1px solid var(--line)}
+.srv:nth-child(even){grid-template-columns:1.2fr .8fr}
+.srv:nth-child(even) .ph{order:2}
+.srv:hover{transform:translateY(-6px);box-shadow:0 26px 50px -30px rgba(29,58,110,.95)}
+.srv .ph{background:var(--sky);min-height:280px;position:relative}
+.srv .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.srv .bd{padding:clamp(26px,3.4vw,44px)}
+.srv p{color:var(--ink-soft);margin:.5em 0 .9em}
+.srv .meta{font-family:var(--sans);font-size:.85rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--gold)}
+.srv .ticks{margin:0}
+@media(max-width:760px){.srv,.srv:nth-child(even){grid-template-columns:1fr}.srv:nth-child(even) .ph{order:0}.srv .ph{min-height:220px}}
+
+/* ---------- lesson format columns ---------- */
+.pkgs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,28px);align-items:stretch}
+@media(max-width:980px){.pkgs{grid-template-columns:1fr;max-width:560px;margin-inline:auto}}
+.pkg{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:38px 30px 34px;
+  display:flex;flex-direction:column;position:relative;transition:transform .45s,box-shadow .45s,border-color .45s;
+}
+.pkg:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:var(--sky-deep)}
+.pkg.feat{background:linear-gradient(180deg,#fff,#eef4fb);border-color:var(--sky-deep);box-shadow:var(--shadow)}
+.pkg .badge{
+  position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--honey);color:var(--navy-deep);
+  font-family:var(--sans);font-size:.76rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:8px 20px;border-radius:100px;white-space:nowrap;
+}
+.pkg h3{font-size:1.8rem;text-align:center}
+.pkg .per{text-align:center;font-family:var(--sans);font-size:.84rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);margin-top:8px}
+.pkg ul{list-style:none;padding:0;margin:22px 0 28px;font-size:1.04rem}
+.pkg li{padding:10px 0 10px 32px;position:relative;border-bottom:1px dashed rgba(28,34,51,.12);color:#333b55;font-weight:500}
+.pkg li:last-child{border-bottom:0}
+.pkg li::before{content:"✦";position:absolute;left:4px;top:9px;color:var(--honey);font-size:.85rem}
+.pkg .btn{margin-top:auto;width:100%}
+
+/* ---------- faq ---------- */
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{
+  list-style:none;cursor:pointer;padding:20px 46px 20px 4px;position:relative;font-family:var(--serif);font-weight:600;font-size:1.28rem;color:var(--navy-deep);transition:color .3s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{color:var(--blue)}
+.faq summary::after{content:"+";position:absolute;right:8px;top:18px;color:var(--gold);font-size:1.5rem;transition:transform .35s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .ans{padding:0 46px 24px 4px;color:var(--ink-soft);font-size:1.06rem}
+
+/* ---------- band ---------- */
+.band{
+  background:linear-gradient(120deg,var(--navy-deep),var(--navy) 55%,#2f5796);color:#eef3fb;text-align:center;
+  padding:clamp(56px,8vw,96px) 0;position:relative;overflow:hidden;isolation:isolate;
+}
+.band h2{color:#fff;max-width:16ch;margin-inline:auto}
+.band .eyebrow{color:#f3cf7a}
+.band p{color:#d5e0f2}
+.band .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.band .btn-ghost{color:#fff;border-color:rgba(255,255,255,.45)}
+.band .btn-ghost:hover{background:#fff;color:var(--navy-deep);border-color:#fff}
+.band .float{color:#fff;opacity:.06}
+
+/* ---------- contact ---------- */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,4vw,56px);align-items:start}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}}
+.info-card,.ask{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px;box-shadow:0 16px 40px -34px rgba(29,58,110,.9)}
+.info-row{display:flex;gap:16px;padding:16px 0;border-bottom:1px dashed rgba(28,34,51,.13)}
+.info-row:last-child{border-bottom:0}
+.info-row .k{font-family:var(--sans);font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);min-width:110px;padding-top:6px}
+.info-row .v{font-size:1.08rem;font-weight:600}
+.info-row .v a{color:var(--blue)}
+.info-row .v a:hover{color:var(--navy-deep)}
+.ask{background:linear-gradient(180deg,#fff,#f3f7fc)}
+.ask .lab{display:block;font-family:var(--sans);font-size:.82rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-soft);margin:22px 0 10px}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pills label{cursor:pointer}
+.pills input{position:absolute;opacity:0;pointer-events:none}
+.pills span{display:inline-block;padding:.6em 1.25em;border-radius:100px;border:1px solid rgba(29,58,110,.25);background:#fff;font-weight:700;font-size:.98rem;color:var(--navy-deep);transition:.25s}
+.pills span:hover{border-color:var(--blue)}
+.pills input:checked+span{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pills input:focus-visible+span{outline:3px solid var(--sky-deep);outline-offset:2px}
+.date-in{
+  width:100%;font-family:var(--sans);font-weight:600;font-size:1.1rem;color:var(--ink);
+  padding:14px 16px;border:1px solid rgba(29,58,110,.25);border-radius:14px;background:#fff;transition:.3s;
+}
+.date-in:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(63,111,181,.16)}
+.ask .btn{width:100%;margin-top:26px}
+.note{font-family:var(--sans);font-size:.92rem;font-weight:600;color:var(--ink-soft);margin-top:14px;text-align:center}
+.note a{color:var(--blue);font-weight:700}
+
+/* ---------- footer ---------- */
+footer.site{background:#fff;border-top:1px solid var(--line);padding:clamp(50px,7vw,80px) 0 0}
+.f-grid{display:grid;grid-template-columns:1.5fr .8fr .9fr 1.1fr;gap:clamp(24px,3vw,44px)}
+@media(max-width:900px){.f-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.f-grid{grid-template-columns:1fr;text-align:center}.f-grid .brand{justify-content:center}}
+.f-grid h4{font-family:var(--sans);font-size:.88rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;font-weight:700}
+.f-grid ul{list-style:none;margin:0;padding:0}
+.f-grid li{margin-bottom:10px;font-size:1.04rem;color:var(--ink-soft);font-weight:500}
+.f-grid a:hover{color:var(--blue)}
+.f-bot{
+  margin-top:clamp(36px,5vw,58px);border-top:1px solid var(--line);padding:22px 0;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font-family:var(--sans);font-size:.82rem;font-weight:600;letter-spacing:.08em;color:#6c7590;text-transform:uppercase;
+}
+
+/* ---------- page banner ---------- */
+.banner{
+  padding:clamp(64px,9vw,110px) 0 clamp(50px,7vw,80px);text-align:center;position:relative;isolation:isolate;overflow:hidden;
+  background:radial-gradient(90% 120% at 50% -10%,#dbe8f7,#fdf9f3 72%);
+  border-bottom:1px solid var(--line);
+}
+.banner h1{font-size:clamp(2.3rem,5.4vw,3.8rem)}
+.banner .heb.sub{display:block;font-size:1.6rem;font-weight:700;color:var(--blue);margin-top:6px}
+.banner p{max-width:660px;margin:16px auto 0;color:var(--ink-soft);font-size:1.12rem}
+
+/* ---------- reveal / routing ---------- */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.8,.3,1),transform .9s cubic-bezier(.2,.8,.3,1)}
+.rv.in{opacity:1;transform:none}
+[data-page]{display:none}
+[data-page].on{display:block;animation:fade .7s cubic-bezier(.2,.8,.3,1)}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.chip{animation:none}.rv{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="topbar">Now welcoming new students ages 6–11 · On Zoom or at home · <a href="#contact" data-link>Request a date</a></div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#home" data-link aria-label="Diva Spa — Hebrew &amp; Jewish Learning">
+      <span class="mark" aria-hidden="true">א</span>
+      <span class="wm"><b>Diva <i>Spa</i></b><small>Hebrew &amp; Jewish Learning</small></span>
+    </a>
+    <ul class="menu">
+      <li><a href="#home" data-link>Home</a></li>
+      <li><a href="#learn" data-link>What We Learn</a></li>
+      <li><a href="#holidays" data-link>Holidays</a></li>
+      <li><a href="#lessons" data-link>Lessons</a></li>
+      <li><a href="#about" data-link>About</a></li>
+      <li><a href="#contact" data-link>Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn btn-sm" href="#contact" data-link>Request a Lesson</a>
+      <button class="burger" aria-label="Menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ===================== HOME ===================== -->
+<div data-page="home" class="on">
+
+  <section class="hero">
+    <span class="float" style="font-size:22rem;left:-3%;top:-8%">א</span>
+    <span class="float" style="font-size:12rem;left:42%;bottom:-6%">ש</span>
+    <div class="wrap hero-grid">
+      <div class="hero-txt">
+        <div class="shalom"><span class="heb">שלום</span> Shalom &amp; welcome!</div>
+        <h1>Hebrew, Judaism &amp; the Holidays — <em>taught with heart.</em></h1>
+        <p class="lead">Gentle, joyful one‑on‑one lessons for children ages 6 to 11. We read, sing, tell stories and celebrate our way through the Jewish year — on Zoom or in the comfort of your home.</p>
+        <div class="btns">
+          <a class="btn" href="#contact" data-link>Request a Lesson</a>
+          <a class="btn btn-ghost" href="#learn" data-link>See What We Learn</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="arch"><img src="images/teacher-reading.jpg" alt="A teacher and a young girl reading a book together at a table"></div>
+        <div class="chip a"><span class="heb">אבג</span><span>Alef‑Bet<small>reading &amp; writing</small></span></div>
+        <div class="chip b"><span class="dot"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><span>Zoom or in‑home<small>whatever suits your family</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap">
+      <ul>
+        <li>Ages 6 to 11</li>
+        <li>Zoom or In‑Home</li>
+        <li>One‑on‑One Attention</li>
+        <li>Hebrew · Judaism · Holidays</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="eyebrow">What we learn</span>
+        <h2 style="margin-top:14px">A Little Learning, a Lot of Joy</h2>
+        <div class="rule"></div>
+        <p>Every lesson mixes reading, stories, songs and hands‑on fun, shaped around your child's age, level and curiosity.</p>
+      </div>
+      <div class="cards">
+        <a class="card c1 rv" href="#learn" data-link>
+          <div class="ic heb">א</div>
+          <h3>Hebrew</h3>
+          <p>The Alef‑Bet, reading, writing and first everyday words — step by step.</p>
+          <div class="line"></div>
+        </a>
+        <a class="card c2 rv" href="#learn" data-link>
+          <div class="ic heb">ת</div>
+          <h3>Judaism</h3>
+          <p>Torah stories, blessings, values and the “why” behind our traditions.</p>
+          <div class="line"></div>
+        </a>
+        <a class="card c3 rv" href="#holidays" data-link>
+          <div class="ic heb">ח</div>
+          <h3>The Holidays</h3>
+          <p>Every holiday of the Jewish year — its story, symbols, songs and foods.</p>
+          <div class="line"></div>
+        </a>
+        <a class="card c4 rv" href="#holidays" data-link>
+          <div class="ic heb">ש</div>
+          <h3>Shabbat</h3>
+          <p>Candles, challah, Kiddush and the blessings that make Friday night special.</p>
+          <div class="line"></div>
+        </a>
+      </div>
+      <div class="ribbon rv">Stories <span>✦</span> Songs <span>✦</span> Blessings <span>✦</span> Celebrations</div>
+    </div>
+  </section>
+
+  <section class="sec white">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="eyebrow">Two ways to learn</span><h2 style="margin-top:14px">On Zoom or at Your Kitchen Table</h2><div class="rule"></div></div>
+      <div class="ways">
+        <div class="way rv">
+          <div class="ph"><img src="images/zoom-lesson.jpg" alt="A child at a desk having an online lesson with a teacher on a laptop" loading="lazy"><span class="tagp">Online</span></div>
+          <div class="bd">
+            <h3>Zoom Lessons</h3>
+            <p>Live, face‑to‑face lessons from anywhere. Screen‑shared stories, letters and games keep little learners engaged the whole time.</p>
+            <a class="btn btn-ghost btn-sm" href="#lessons" data-link>How Zoom Lessons Work</a>
+          </div>
+        </div>
+        <div class="way rv">
+          <div class="ph"><img src="images/teacher-home.jpg" alt="A teacher helping a young girl with her work at a table at home" loading="lazy"><span class="tagp">In person</span></div>
+          <div class="bd">
+            <h3>In‑Home Lessons</h3>
+            <p>I come to you. Books, flashcards and crafts at your own table — cozy, personal and wonderful for hands‑on learners.</p>
+            <a class="btn btn-ghost btn-sm" href="#lessons" data-link>How In‑Home Lessons Work</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="eyebrow">How it works</span><h2 style="margin-top:14px">Three Simple Steps</h2><div class="rule"></div></div>
+      <div class="steps">
+        <div class="step rv"><div class="num">א</div><h3>Pick a Date</h3><p>Choose Zoom or in‑home and the day you'd like to begin, then send me an email.</p></div>
+        <div class="step rv"><div class="num">ב</div><h3>We Say Hello</h3><p>I'll write back to confirm the time and learn a little about your child and what you're hoping for.</p></div>
+        <div class="step rv"><div class="num">ג</div><h3>Learning Begins</h3><p>Lessons start gently and grow with your child — one letter, one story, one holiday at a time.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec white">
+    <div class="wrap split">
+      <div class="txt rv">
+        <span class="eyebrow">Meet your teacher</span>
+        <h2 style="margin:16px 0 0">Patient, Warm &amp; Never in a Hurry</h2>
+        <div class="rule" style="margin-inline:0"></div>
+        <p>Now that I'm retired, I finally have time for what I love most: sharing our language, our stories and our holidays with children.</p>
+        <p>I teach one child at a time, at their pace. Some arrive knowing their letters; some have never seen an Alef. Both are perfect places to start. My hope is simple — that your child feels proud, curious and at home in their Jewish heritage.</p>
+        <p class="sig">— Your Morah (teacher)</p>
+        <a class="btn btn-ghost" href="#about" data-link style="margin-top:14px">More About Me</a>
+      </div>
+      <div class="frame rv">
+        <img src="images/family-reading.jpg" alt="A family gathered together, reading from a book" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="eyebrow">Through the Jewish year</span><h2 style="margin-top:14px">Every Holiday, Brought to Life</h2><div class="rule"></div><p>We learn each holiday just before it arrives, so your child comes to the table knowing the story, the songs and the blessings.</p></div>
+      <div class="hol">
+        <a class="hcard rv" href="#holidays" data-link><img src="images/shabbat.jpg" alt="A Shabbat table with challah, wine and candles" loading="lazy"><div class="in"><span class="heb">שבת</span><h3>Shabbat</h3></div></a>
+        <a class="hcard rv" href="#holidays" data-link><img src="images/hanukkah.jpg" alt="A mother and child with a Hanukkah menorah" loading="lazy"><div class="in"><span class="heb">חנוכה</span><h3>Hanukkah</h3></div></a>
+        <a class="hcard rv" href="#holidays" data-link><img src="images/passover.jpg" alt="A Passover table with matzah" loading="lazy"><div class="in"><span class="heb">פסח</span><h3>Passover</h3></div></a>
+      </div>
+      <div class="center" style="margin-top:40px"><a class="btn btn-ghost rv" href="#holidays" data-link>See All the Holidays</a></div>
+    </div>
+  </section>
+
+  <section class="band">
+    <span class="float" style="font-size:20rem;right:2%;top:-30%">ב</span>
+    <span class="float" style="font-size:14rem;left:4%;bottom:-30%">ל</span>
+    <div class="wrap">
+      <span class="eyebrow">Ready when you are</span>
+      <h2 style="margin-top:16px">Let's Pick a Day to Begin</h2>
+      <p style="max-width:560px;margin:14px auto 0">Tell me the date you have in mind and whether you prefer Zoom or in‑home. I'll reply personally.</p>
+      <div class="btns">
+        <a class="btn btn-gold" href="#contact" data-link>Choose a Preferred Date</a>
+        <a class="btn btn-ghost js-mail" href="mailto:hello@divaspa.ca">hello@divaspa.ca</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== WHAT WE LEARN ===================== -->
+<div data-page="learn">
+  <section class="banner">
+    <span class="float" style="font-size:18rem;left:3%;top:-18%">ל</span>
+    <span class="float" style="font-size:14rem;right:5%;bottom:-30%">מ</span>
+    <div class="wrap">
+      <span class="eyebrow">What we learn</span>
+      <h1 style="margin-top:16px">Hebrew, Judaism &amp; Tradition</h1>
+      <span class="heb sub">לומדים ביחד</span>
+      <div class="rule"></div>
+      <p>Three strands woven into every lesson — always at your child's level, always with a story or a song close by.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="slist">
+        <div class="srv rv">
+          <div class="ph"><img src="images/hebrew-text.jpg" alt="Printed Hebrew text" loading="lazy"></div>
+          <div class="bd">
+            <div class="meta">Language</div>
+            <h3 style="margin-top:8px">Hebrew</h3>
+            <p>We begin with the shapes and sounds of the Alef‑Bet and build, gently, toward reading real words and short sentences.</p>
+            <ul class="ticks">
+              <li>All 22 letters and the vowels</li>
+              <li>Reading and writing in print</li>
+              <li>Everyday words: family, colours, numbers, food</li>
+              <li>Greetings and simple conversation</li>
+            </ul>
+          </div>
+        </div>
+        <div class="srv rv">
+          <div class="ph"><img src="images/torah-scroll.jpg" alt="A hand following the text of an open Torah scroll" loading="lazy"></div>
+          <div class="bd">
+            <div class="meta">Heritage</div>
+            <h3 style="margin-top:8px">Judaism</h3>
+            <p>The stories and ideas that have been handed from grandparents to grandchildren for thousands of years, told in a way children love.</p>
+            <ul class="ticks">
+              <li>Torah stories, from Creation to Moses</li>
+              <li>Everyday blessings and the Shema</li>
+              <li>Symbols: mezuzah, kippah, tallit, Torah</li>
+              <li>Values: kindness, gratitude and tzedakah</li>
+            </ul>
+          </div>
+        </div>
+        <div class="srv rv">
+          <div class="ph"><img src="images/menorah-child.jpg" alt="A child lighting the candles of a Hanukkah menorah" loading="lazy"></div>
+          <div class="bd">
+            <div class="meta">The Jewish year</div>
+            <h3 style="margin-top:8px">Holidays &amp; Shabbat</h3>
+            <p>Each holiday has a story, a taste, a song and a blessing. We learn them all just in time to celebrate at home.</p>
+            <ul class="ticks">
+              <li>The story and meaning of each holiday</li>
+              <li>Blessings and songs to sing at the table</li>
+              <li>Crafts and activities to share with family</li>
+            </ul>
+            <a class="btn btn-ghost btn-sm" href="#holidays" data-link style="margin-top:18px">Explore the Holidays</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec white">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="eyebrow">Try it</span><h2 style="margin-top:14px">Meet the Alef‑Bet</h2><div class="rule"></div><p>Tap a letter to see its name and sound. Hebrew is read from right to left!</p></div>
+      <div class="ab rv">
+        <div class="ab-grid" id="abGrid"></div>
+        <div class="ab-show" aria-live="polite">
+          <div class="big heb" id="abBig">א</div>
+          <div class="nm" id="abName">Alef</div>
+          <div class="sd" id="abSound">silent letter</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap split rev">
+      <div class="frame tall rv"><img src="images/dreidel.jpg" alt="Hands playing a colourful dreidel game" loading="lazy"></div>
+      <div class="txt rv">
+        <span class="eyebrow">A typical lesson</span>
+        <h2 style="margin:16px 0 0">Learning That Feels Like Play</h2>
+        <div class="rule" style="margin-inline:0"></div>
+        <p>Children this age learn best when they're moving, laughing and curious. A lesson usually flows like this:</p>
+        <ul class="ticks">
+          <li>A warm hello and a quick review game</li>
+          <li>New letters or words, with reading practice</li>
+          <li>A story from the Torah or about the coming holiday</li>
+          <li>A song, a blessing or a small craft to finish</li>
+        </ul>
+        <a class="btn" href="#contact" data-link>Request a Lesson</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== HOLIDAYS ===================== -->
+<div data-page="holidays">
+  <section class="banner">
+    <span class="float" style="font-size:18rem;left:4%;top:-20%">ח</span>
+    <span class="float" style="font-size:14rem;right:6%;bottom:-28%">ג</span>
+    <div class="wrap">
+      <span class="eyebrow">Through the Jewish year</span>
+      <h1 style="margin-top:16px">All the Holidays</h1>
+      <span class="heb sub">חגים ומועדים</span>
+      <div class="rule"></div>
+      <p>From Rosh Hashanah to Shavuot, and Shabbat every week — we learn each one as it comes around.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="hol">
+        <div class="hcard rv"><img src="images/shabbat.jpg" alt="A Shabbat table with challah, wine and candles" loading="lazy"><span class="when">Every week</span><div class="in"><span class="heb">שבת</span><h3>Shabbat</h3><p>Candles, Kiddush, challah and a day of rest. We learn the blessings and why Friday night feels different.</p></div></div>
+        <div class="hcard rv"><img src="images/rosh-hashanah.jpg" alt="Honey being drizzled over apple and pomegranate" loading="lazy"><span class="when">Fall</span><div class="in"><span class="heb">ראש השנה</span><h3>Rosh Hashanah</h3><p>The Jewish New Year — apples and honey, the sound of the shofar and wishes for a sweet year.</p></div></div>
+        <div class="hcard rv"><img src="images/sukkot.jpg" alt="A family gathered in a sukkah" loading="lazy"><span class="when">Fall</span><div class="in"><span class="heb">סוכות</span><h3>Sukkot</h3><p>Building and decorating the sukkah, shaking the lulav and etrog, and welcoming guests.</p></div></div>
+        <div class="hcard rv"><img src="images/hanukkah.jpg" alt="A mother and child with a Hanukkah menorah" loading="lazy"><span class="when">Winter</span><div class="in"><span class="heb">חנוכה</span><h3>Hanukkah</h3><p>Eight nights of light: the Maccabees, the miracle of the oil, dreidels, latkes and the candle blessings.</p></div></div>
+        <div class="hcard rv"><img src="images/purim.jpg" alt="Hamantaschen cookies dusted with sugar" loading="lazy"><span class="when">Late winter</span><div class="in"><span class="heb">פורים</span><h3>Purim</h3><p>Queen Esther's brave story, costumes, noisy groggers and sweet hamantaschen.</p></div></div>
+        <div class="hcard rv"><img src="images/passover.jpg" alt="A Passover table with matzah" loading="lazy"><span class="when">Spring</span><div class="in"><span class="heb">פסח</span><h3>Passover</h3><p>The Exodus from Egypt, the Seder plate, matzah — and getting ready to sing the Four Questions.</p></div></div>
+      </div>
+      <div class="hmini">
+        <div class="hm rv"><span class="heb">יום כיפור</span><b>Yom Kippur</b><p>Saying sorry, forgiving and starting fresh.</p></div>
+        <div class="hm rv"><span class="heb">שמחת תורה</span><b>Simchat Torah</b><p>Dancing with the Torah and beginning it again.</p></div>
+        <div class="hm rv"><span class="heb">ט״ו בשבט</span><b>Tu BiShvat</b><p>The New Year of the Trees and caring for nature.</p></div>
+        <div class="hm rv"><span class="heb">שבועות</span><b>Shavuot</b><p>Receiving the Torah at Mount Sinai.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <span class="float" style="font-size:20rem;right:2%;top:-30%">ח</span>
+    <div class="wrap">
+      <span class="eyebrow">Next holiday coming up?</span>
+      <h2 style="margin-top:16px">Let's Get Ready Together</h2>
+      <p style="max-width:560px;margin:14px auto 0">A few lessons before a holiday make it so much more meaningful for a child.</p>
+      <div class="btns"><a class="btn btn-gold" href="#contact" data-link>Request a Lesson</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== LESSONS ===================== -->
+<div data-page="lessons">
+  <section class="banner">
+    <span class="float" style="font-size:18rem;left:4%;top:-20%">ש</span>
+    <span class="float" style="font-size:14rem;right:6%;bottom:-28%">ע</span>
+    <div class="wrap">
+      <span class="eyebrow">How lessons work</span>
+      <h1 style="margin-top:16px">Lessons</h1>
+      <span class="heb sub">שיעורים</span>
+      <div class="rule"></div>
+      <p>For children ages 6 to 11. Choose the setting that suits your family — the warmth and the learning are the same.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="pkgs">
+        <div class="pkg rv">
+          <h3>Zoom</h3>
+          <div class="per">Online · From anywhere</div>
+          <ul>
+            <li>Live one‑on‑one video lessons</li>
+            <li>Screen‑shared letters, stories and games</li>
+            <li>No travel — just a quiet spot and a device</li>
+            <li>A parent is welcome to sit in</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact" data-link data-type="Zoom">Request Zoom Lessons</a>
+        </div>
+        <div class="pkg feat rv">
+          <span class="badge">Most Personal</span>
+          <h3>In‑Home</h3>
+          <div class="per">In person · At your home</div>
+          <ul>
+            <li>I come to your home</li>
+            <li>Books, flashcards and hands‑on crafts</li>
+            <li>Wonderful for younger or active learners</li>
+            <li>Easy for the whole family to join in</li>
+          </ul>
+          <a class="btn" href="#contact" data-link data-type="In-home">Request In‑Home Lessons</a>
+        </div>
+        <div class="pkg rv">
+          <h3>Siblings &amp; Friends</h3>
+          <div class="per">Small groups · Zoom or in‑home</div>
+          <ul>
+            <li>Two or three children learning together</li>
+            <li>Great for siblings and cousins</li>
+            <li>Holiday‑prep sessions before each festival</li>
+            <li>Just ask — I'm happy to arrange it</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact" data-link data-type="Not sure yet">Ask About Groups</a>
+        </div>
+      </div>
+      <p class="center muted rv" style="margin-top:34px;font-size:1rem">Lesson length, schedule and rates are arranged personally by email.</p>
+    </div>
+  </section>
+
+  <section class="sec white">
+    <div class="narrow">
+      <div class="sec-head rv"><span class="eyebrow">Good to know</span><h2 style="margin-top:14px">Questions Parents Ask</h2><div class="rule"></div></div>
+      <div class="faq rv">
+        <details open><summary>My child has never learned any Hebrew. Is that okay?</summary><div class="ans">Absolutely. Many children start from the very first letter. Lessons begin wherever your child is and move at their pace.</div></details>
+        <details><summary>What ages do you teach?</summary><div class="ans">Children from 6 to 11. Lessons are shaped around each child's age, attention span and interests.</div></details>
+        <details><summary>Does my child need anything for a Zoom lesson?</summary><div class="ans">A computer or tablet with a camera, a quiet spot, and a pencil and paper. That's all.</div></details>
+        <details><summary>Can we focus only on the holidays, or only on Hebrew?</summary><div class="ans">Yes. Some families want reading practice, others want holiday preparation, and most enjoy a mix. Tell me what matters to you and we'll plan around it.</div></details>
+        <details><summary>How do we book?</summary><div class="ans">Pick a preferred date on the <a href="#contact" data-link style="color:var(--blue);font-weight:700">contact page</a> and send me an email. I'll reply to confirm a time and answer any questions.</div></details>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== ABOUT ===================== -->
+<div data-page="about">
+  <section class="banner">
+    <span class="float" style="font-size:18rem;left:4%;top:-20%">מ</span>
+    <span class="float" style="font-size:14rem;right:6%;bottom:-28%">ה</span>
+    <div class="wrap">
+      <span class="eyebrow">About</span>
+      <h1 style="margin-top:16px">Meet Your Morah</h1>
+      <span class="heb sub">המורה שלכם</span>
+      <div class="rule"></div>
+      <p>“Morah” means teacher in Hebrew — and it's my favourite thing to be called.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap split">
+      <div class="txt rv">
+        <span class="eyebrow">My story</span>
+        <h2 style="margin:16px 0 0">Passing It On, One Child at a Time</h2>
+        <div class="rule" style="margin-inline:0"></div>
+        <p>Our language, our stories and our holidays have always been passed from one generation to the next, around kitchen tables and holiday tables. That is exactly how I like to teach.</p>
+        <p>Now that I'm retired, I have the time to give each child my full attention. No rushing, no crowded classroom — just a patient teacher, a curious child and a good story.</p>
+        <p>Whether we meet on Zoom or at your home, my goal is the same: for your child to feel proud of who they are, and to be excited when the next holiday comes.</p>
+        <p class="sig">— Your Morah</p>
+      </div>
+      <div class="frame tall rv"><img src="images/teacher-reading.jpg" alt="A teacher and a young girl reading a book together" loading="lazy" style="object-position:70% 50%"></div>
+    </div>
+  </section>
+
+  <section class="sec white">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="eyebrow">What matters to me</span><h2 style="margin-top:14px">How I Teach</h2><div class="rule"></div></div>
+      <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
+        <div class="card c1 rv"><div class="ic heb">ס</div><h3>Patience</h3><p>Every child learns at their own speed. We never rush a letter or a question.</p></div>
+        <div class="card c2 rv"><div class="ic heb">ש</div><h3>Joy</h3><p>Songs, stories and games. If a child is smiling, a child is learning.</p></div>
+        <div class="card c3 rv"><div class="ic heb">מ</div><h3>Meaning</h3><p>Not just what we do, but why — so traditions feel like their own.</p></div>
+        <div class="card c4 rv"><div class="ic heb">ב</div><h3>Family</h3><p>Parents and grandparents are always welcome to listen in and join.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <span class="eyebrow">I'd love to meet you</span>
+      <h2 style="margin-top:16px">Say Shalom</h2>
+      <div class="btns"><a class="btn btn-gold" href="#contact" data-link>Request a Lesson</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== CONTACT ===================== -->
+<div data-page="contact">
+  <section class="banner">
+    <span class="float" style="font-size:18rem;left:4%;top:-20%">ש</span>
+    <span class="float" style="font-size:14rem;right:6%;bottom:-28%">ם</span>
+    <div class="wrap">
+      <span class="eyebrow">Contact</span>
+      <h1 style="margin-top:16px">Let's Pick a Date</h1>
+      <span class="heb sub">בואו נתחיל</span>
+      <div class="rule"></div>
+      <p>Choose the day you'd like and send me an email. I reply to every message personally.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap contact-grid">
+      <div class="info-card rv">
+        <h3 style="margin-bottom:10px">Get in Touch</h3>
+        <div class="info-row"><div class="k">Email</div><div class="v"><a class="js-mail" href="mailto:hello@divaspa.ca">hello@divaspa.ca</a></div></div>
+        <div class="info-row"><div class="k">Lessons</div><div class="v">On Zoom, or in your home</div></div>
+        <div class="info-row"><div class="k">Ages</div><div class="v">Children 6 to 11</div></div>
+        <div class="info-row"><div class="k">Subjects</div><div class="v">Hebrew · Judaism · Holidays</div></div>
+        <p class="muted" style="font-size:1rem;margin:18px 0 0">In your email, it helps to mention your child's age and whether they've learned any Hebrew before.</p>
+      </div>
+
+      <div class="ask rv" id="ask">
+        <h3>Request a Lesson by Email</h3>
+        <p class="muted" style="font-size:1rem;margin-top:6px">Pick your preferences, then tap the button — your email app opens with everything filled in, ready to send.</p>
+
+        <span class="lab" id="lt">Lesson type</span>
+        <div class="pills" role="radiogroup" aria-labelledby="lt">
+          <label><input type="radio" name="type" value="Zoom" checked><span>Zoom</span></label>
+          <label><input type="radio" name="type" value="In-home"><span>In‑home</span></label>
+          <label><input type="radio" name="type" value="Not sure yet"><span>Not sure yet</span></label>
+        </div>
+
+        <label class="lab" for="pdate">Preferred date</label>
+        <input class="date-in" type="date" id="pdate">
+
+        <span class="lab" id="tt">Preferred time of day</span>
+        <div class="pills" role="radiogroup" aria-labelledby="tt">
+          <label><input type="radio" name="time" value="Morning"><span>Morning</span></label>
+          <label><input type="radio" name="time" value="Afternoon" checked><span>Afternoon</span></label>
+          <label><input type="radio" name="time" value="Evening"><span>Evening</span></label>
+        </div>
+
+        <a class="btn" id="mailBtn" href="mailto:hello@divaspa.ca">Email My Preferred Date</a>
+        <div class="note">Or simply write to <a class="js-mail" href="mailto:hello@divaspa.ca">hello@divaspa.ca</a></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a class="brand" href="#home" data-link>
+          <span class="mark" aria-hidden="true">א</span>
+          <span class="wm"><b>Diva <i>Spa</i></b><small>Hebrew &amp; Jewish Learning</small></span>
+        </a>
+        <p class="muted" style="font-size:1rem;margin-top:18px;max-width:30em">Hebrew, Judaism and holiday lessons for children ages 6 to 11 — on Zoom or in your home.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#home" data-link>Home</a></li>
+          <li><a href="#learn" data-link>What We Learn</a></li>
+          <li><a href="#holidays" data-link>Holidays</a></li>
+          <li><a href="#lessons" data-link>Lessons</a></li>
+          <li><a href="#about" data-link>About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>We Learn</h4>
+        <ul>
+          <li>The Alef‑Bet</li>
+          <li>Hebrew Reading</li>
+          <li>Torah Stories</li>
+          <li>Blessings &amp; Songs</li>
+          <li>Shabbat &amp; Holidays</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <ul>
+          <li><a class="js-mail" href="mailto:hello@divaspa.ca">hello@divaspa.ca</a></li>
+          <li>Zoom &amp; in‑home lessons</li>
+          <li><a href="#contact" data-link style="color:var(--blue);font-weight:700">Request a lesson date →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>© <span id="yr"></span> Diva Spa · All rights reserved</span>
+      <span>Taught with love · <span class="heb" style="font-size:1.1em">באהבה</span></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var EMAIL='hello@divaspa.ca';
+  var pages=document.querySelectorAll('[data-page]');
+  var links=document.querySelectorAll('.menu a');
+
+  function route(){
+    var id=(location.hash||'#home').replace('#','');
+    if(!document.querySelector('[data-page="'+id+'"]')) id='home';
+    pages.forEach(function(p){p.classList.toggle('on',p.dataset.page===id)});
+    links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+id)});
+    document.body.classList.remove('nav-open');
+    window.scrollTo(0,0);
+    reveal();
+  }
+  window.addEventListener('hashchange',route);
+
+  // header shadow
+  var hd=document.querySelector('header.site');
+  addEventListener('scroll',function(){hd.classList.toggle('scrolled',scrollY>20)},{passive:true});
+
+  // burger
+  document.querySelector('.burger').addEventListener('click',function(){
+    document.body.classList.toggle('nav-open');
+  });
+  document.addEventListener('click',function(e){
+    if(document.body.classList.contains('nav-open') && !e.target.closest('.menu') && !e.target.closest('.burger'))
+      document.body.classList.remove('nav-open');
+    // "Request Zoom / In-home" buttons preselect the lesson type on the contact page
+    var t=e.target.closest('[data-type]');
+    if(t){var r=document.querySelector('input[name="type"][value="'+t.dataset.type+'"]');if(r){r.checked=true;buildMail()}}
+  });
+
+  // reveal on scroll
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+  },{threshold:.1,rootMargin:'0px 0px -40px'});
+  function reveal(){
+    document.querySelectorAll('.rv').forEach(function(el,i){
+      var page=el.closest('[data-page]');
+      if(page && !page.classList.contains('on')) return;
+      if(!el.classList.contains('in')){el.style.transitionDelay=(i%4)*90+'ms';io.observe(el)}
+    });
+  }
+
+  // alef-bet explorer
+  var AB=[['א','Alef','silent letter'],['ב','Bet','sounds like B or V'],['ג','Gimel','sounds like G'],['ד','Dalet','sounds like D'],
+    ['ה','Hey','sounds like H'],['ו','Vav','sounds like V'],['ז','Zayin','sounds like Z'],['ח','Chet','a throaty “ch”'],
+    ['ט','Tet','sounds like T'],['י','Yud','sounds like Y'],['כ','Kaf','sounds like K or “ch”'],['ל','Lamed','sounds like L'],
+    ['מ','Mem','sounds like M'],['נ','Nun','sounds like N'],['ס','Samech','sounds like S'],['ע','Ayin','silent letter'],
+    ['פ','Pey','sounds like P or F'],['צ','Tzadi','sounds like “tz”'],['ק','Kuf','sounds like K'],['ר','Resh','sounds like R'],
+    ['ש','Shin','sounds like “sh” or S'],['ת','Tav','sounds like T']];
+  var grid=document.getElementById('abGrid');
+  AB.forEach(function(l,i){
+    var b=document.createElement('button');
+    b.type='button';b.textContent=l[0];b.setAttribute('aria-label',l[1]);
+    if(i===0) b.classList.add('on');
+    b.addEventListener('click',function(){
+      grid.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on');
+      document.getElementById('abBig').textContent=l[0];
+      document.getElementById('abName').textContent=l[1];
+      document.getElementById('abSound').textContent=l[2];
+    });
+    grid.appendChild(b);
+  });
+
+  // preferred date -> pre-filled email (no form, nothing is sent from the site)
+  var pd=document.getElementById('pdate'),mb=document.getElementById('mailBtn');
+  var now=new Date();
+  pd.min=new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
+  function val(n){var r=document.querySelector('input[name="'+n+'"]:checked');return r?r.value:''}
+  function niceDate(v){
+    if(!v) return 'Flexible';
+    var p=v.split('-');
+    return new Date(+p[0],p[1]-1,+p[2]).toLocaleDateString('en-CA',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  }
+  function buildMail(){
+    var body=['Shalom,','','I would like to request a lesson.','',
+      'Lesson type: '+val('type'),
+      'Preferred date: '+niceDate(pd.value),
+      'Preferred time: '+val('time'),'',
+      "My child's name and age: ",
+      'Hebrew learned so far: ','',
+      'Thank you!'].join('\n');
+    mb.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Lesson request — '+niceDate(pd.value))+'&body='+encodeURIComponent(body);
+  }
+  document.getElementById('ask').addEventListener('change',buildMail);
+  pd.addEventListener('input',buildMail);
+  buildMail();
+
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  route();
+})();
+</script>
+</body>
+</html>
