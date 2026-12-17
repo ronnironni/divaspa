@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" role="img" aria-label="Diva Spa — Hebrew &amp; Jewish Learning">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3f6fb5"/><stop offset="1" stop-color="#13284f"/></linearGradient></defs>
-  <path d="M14 66C14 36 35.5 14 62 14s48 22 48 52v44a20 20 0 0 1-20 20H34a20 20 0 0 1-20-20z" fill="url(#g)"/>
-  <text x="62" y="108" text-anchor="middle" font-family="'Frank Ruhl Libre','Times New Roman','Arial Hebrew',serif" font-weight="700" font-size="84" fill="#f3cf7a">א</text>
-  <path d="M112 8c1.300 7 3.700 9.400 10.700 10.700C115.700 20 113.300 22.400 112 29.400 110.700 22.400 108.300 20 101.300 18.700 108.300 17.400 110.700 15 112 8z" fill="#e2a93b"/>
-  <text x="140" y="86" font-family="'Playfair Display',Georgia,serif" font-weight="700" font-size="76" fill="#13284f">Diva <tspan font-style="italic" font-weight="500" fill="#3f6fb5">Spa</tspan></text>
-  <text x="143" y="122" font-family="Quicksand,'Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="19" letter-spacing="5" fill="#a8813a">HEBREW &amp; JEWISH LEARNING</text>
-</svg>
